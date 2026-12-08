@@ -16,5 +16,8 @@
     "product": "Wiznet W55RP20-EVB-Pico",
     "thumbnail": "",
     "url": "https://docs.wiznet.io/Product/iMCU/W55RP20/w55rp20-evb-pico",
+    "variants": {
+        "TOE": "TCP/IP on the WIZnet chip (TOE), no lwIP"
+    },
     "vendor": "Wiznet"
 }
