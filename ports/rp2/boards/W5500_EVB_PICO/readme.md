@@ -6,7 +6,7 @@ To use network / socket based code, connect ethernet port to network with DHCP r
 
 ```
 >>> import network
->>> nic = network.WIZNET5K()
+>>> nic = network.WIZNET6K()
 >>> nic.active(True)
 >>> nic.ifconfig()
 ('0.0.0.0', '0.0.0.0', '0.0.0.0', '0.0.0.0')
