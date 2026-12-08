@@ -16,5 +16,8 @@
     "product": "W5500-EVB-Pico2",
     "thumbnail": "",
     "url": "https://docs.wiznet.io/Product/Chip/Ethernet/W5500/w5500-evb-pico2",
+    "variants": {
+        "TOE": "TCP/IP on the WIZnet chip (TOE), no lwIP"
+    },
     "vendor": "WIZnet"
 }

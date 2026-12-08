@@ -16,5 +16,8 @@
     "product": "W6100-EVB-Pico2",
     "thumbnail": "",
     "url": "https://docs.wiznet.io/Product/Chip/Ethernet/W6100/w6100-evb-pico2",
+    "variants": {
+        "TOE": "TCP/IP on the WIZnet chip (TOE), no lwIP"
+    },
     "vendor": "WIZnet"
 }
